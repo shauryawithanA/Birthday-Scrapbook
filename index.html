@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5d66e">
+  <title>A Little Book of Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sun-dust" aria-hidden="true"></div>
+  <main>
+    <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-card">
+        <p class="eyebrow">a tiny surprise, made with love</p>
+        <h1 id="welcome-title">HAPPY BIRTHDAY<br><span>MERI CUTUE BABY!!</span></h1>
+        <p class="welcome-sub">A little something for my special one...</p>
+        <p class="welcome-note">(four of my most cherished memories with you)</p>
+        <button class="sunflower-button" id="start-button" aria-label="Press the sunflower to open your birthday book">
+          <span class="sunflower" aria-hidden="true">
+            <span class="petals"></span><span class="flower-center">✦</span>
+          </span>
+          <span class="tap-label">press the sunflower</span>
+        </button>
+      </div>
+      <span class="corner-flower corner-one" aria-hidden="true">✿</span>
+      <span class="corner-flower corner-two" aria-hidden="true">✿</span>
+    </section>
+
+    <section class="book-scene hidden" id="book-scene" aria-label="Birthday scrapbook">
+      <div class="book-wrap" id="book-wrap">
+        <div class="book-pages">
+          <div class="page-spread">
+            <div class="page left-page">
+              <div class="page-inner">
+                <p class="tiny-label">A COLLECTION OF LITTLE MOMENTS</p>
+                <div class="intro-sunflower" aria-hidden="true">🌻</div>
+                <h2 class="inside-title">A Little Book<br>of Us</h2>
+                <p class="handwritten">the little things are the big things</p>
+                <div class="inside-rule"></div>
+                <p class="inside-small">four memories i'll keep close, always.</p>
+                <span class="page-number">01</span>
+              </div>
+            </div>
+            <div class="page right-page">
+              <div class="page-inner">
+                <p class="tiny-label">A NOTE FOR YOU</p>
+                <h2 class="note-heading">To my favourite person,</h2>
+                <p class="note-copy">Some moments become special without even trying. These are four little pieces of time that I wish I could keep in a pocket and revisit whenever I want.</p>
+                <p class="handwritten note-sign">here's to us. ♡</p>
+                <span class="page-number">02</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="book-cover" id="book-cover" aria-label="Open the book">
+          <span class="cover-spine"></span>
+          <span class="cover-content">
+            <span class="cover-top">A COLLECTION OF LITTLE MOMENTS</span>
+            <span class="cover-flower" aria-hidden="true">🌻</span>
+            <span class="cover-title">A Little<br>Book of Us</span>
+            <span class="cover-divider"></span>
+            <span class="cover-bottom">made with love · 2026</span>
+            <span class="cover-hint">tap to open</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="memories hidden" id="memories" aria-live="polite">
+      <div class="memory-shell">
+        <div class="memory-topline"><span>OUR LITTLE SCRAPBOOK</span><span id="page-count">01 / 04</span></div>
+        <div class="memory-layout">
+          <div class="photo-mat">
+            <span class="tape tape-a"></span><span class="tape tape-b"></span>
+            <img id="memory-image" src="images/memory-1-first-date.jpg" alt="A cherished memory together">
+            <span class="photo-caption" id="photo-caption">a moment to keep</span>
+          </div>
+          <div class="memory-copy">
+            <p class="memory-kicker" id="memory-kicker">MEMORY NO. 01</p>
+            <h2 id="memory-title">Our first date</h2>
+            <p id="memory-text">One of the most awkward moments of my life, but also one I'll never forget because of how sweet it was. &lt;3</p>
+            <p class="handwritten memory-doodle">kept close to my heart ♡</p>
+            <div class="flower-progress" id="flower-progress" aria-label="Memory progress">
+              <span class="progress-flower active" title="Memory one">✿</span>
+              <span class="progress-flower" title="Memory two">✿</span>
+              <span class="progress-flower" title="Memory three">✿</span>
+              <span class="progress-flower" title="Memory four">✿</span>
+            </div>
+          </div>
+        </div>
+        <div class="memory-controls">
+          <button class="nav-button" id="prev-button" disabled>← previous</button>
+          <span class="page-dots" id="page-dots">● ○ ○ ○</span>
+          <button class="nav-button" id="next-button">next memory →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cake-stage hidden" id="cake-stage">
+      <div class="cake-card">
+        <p class="eyebrow">one last little thing...</p>
+        <h2>Make a wish, birthday girl!</h2>
+        <p class="cake-subtitle">There's one last little surprise waiting for you.</p>
+        <button class="cake-button" id="cake-button" aria-label="Cut the birthday cake">
+          <span class="cake-plate"></span>
+          <span class="cake">
+            <span class="candle candle-one"><i></i></span>
+            <span class="candle candle-two"><i></i></span>
+            <span class="candle candle-three"><i></i></span>
+            <span class="cake-top"></span>
+            <span class="cake-layer layer-top"></span>
+            <span class="cake-layer layer-bottom"></span>
+            <span class="icing-drip drip-one"></span><span class="icing-drip drip-two"></span><span class="icing-drip drip-three"></span>
+            <span class="cake-decoration">✦　♡　✦</span>
+          </span>
+          <span class="cake-tap">tap the cake!</span>
+        </button>
+        <div class="final-message hidden" id="final-message">
+          <h2>HAPPYYYY 19th BIRTHDAY MERI CUTIE BABYYY AYYAYAYAYAYYYAYYA I LOVE YOU SOO MUCHHHH 😭💛</h2>
+          <p>ITS FINALLY YOUR BIRTHDAYYY SO LONG AWAITEDDD YAYAYAY!! I HOPE YOU HAVE THE BESTEST DAY EVER AND ENJOY EVERY SECOND OF ITTT. YOU DESERVE ALL THE HAPPINESS IN THE WORLD AND SO MUCH MORE. MWAAAAHHHHHHHHHH 😋😋😋😋</p>
+          <span class="handwritten">with all my love, always ♡</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
