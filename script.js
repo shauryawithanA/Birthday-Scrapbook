@@ -35,6 +35,35 @@ const bookScene = $("book-scene");
 const cover = $("book-cover");
 const memoriesSection = $("memories");
 const cakeStage = $("cake-stage");
+const backgroundMusic = $("background-music");
+const musicToggle = $("music-toggle");
+const musicVolume = $("music-volume");
+
+backgroundMusic.volume = Number(musicVolume.value);
+function updateMusicButton() {
+  const playing = !backgroundMusic.paused;
+  musicToggle.innerHTML = playing ? "♫ <span>pause music</span>" : "♫ <span>play music</span>";
+  musicToggle.setAttribute("aria-label", playing ? "Pause background music" : "Play background music");
+}
+async function startMusic() {
+  try {
+    await backgroundMusic.play();
+    updateMusicButton();
+  } catch (error) {
+    updateMusicButton();
+    console.info("Background music could not start. The audio file may not be available yet.", error);
+  }
+}
+musicToggle.addEventListener("click", async () => {
+  if (backgroundMusic.paused) await startMusic();
+  else { backgroundMusic.pause(); updateMusicButton(); }
+});
+musicVolume.addEventListener("input", () => {
+  backgroundMusic.volume = Number(musicVolume.value);
+});
+backgroundMusic.addEventListener("play", updateMusicButton);
+backgroundMusic.addEventListener("pause", updateMusicButton);
+backgroundMusic.addEventListener("error", updateMusicButton);
 let current = 0;
 const collected = new Set();
 
