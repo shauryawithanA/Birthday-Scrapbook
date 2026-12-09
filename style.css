@@ -110,3 +110,12 @@ h1 span{color:#c38b20}
   .flower-progress{justify-content:center}.memory-controls{margin-top:22px}.nav-button{padding:10px 11px;font-size:.75rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Small, unobtrusive background-music controls */
+.music-player{position:fixed;right:18px;bottom:16px;z-index:30;display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid rgba(139,103,59,.24);border-radius:999px;background:rgba(255,250,239,.94);box-shadow:0 5px 22px rgba(87,60,31,.12);backdrop-filter:blur(10px);color:#76532f;font-size:.78rem}
+.music-player button{border:0;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.music-player button span{margin-left:4px}
+.volume-control{font-size:.68rem;opacity:.75}
+.music-player input{width:64px;accent-color:#a77b46;cursor:pointer}
+@media(max-width:650px){.music-player{right:10px;bottom:10px;padding:8px 10px;gap:7px}.music-player input{width:48px}}
